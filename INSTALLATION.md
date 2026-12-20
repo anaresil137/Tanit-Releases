@@ -2,6 +2,8 @@
 
 The v1.0.8 Windows Desktop pre-release is available from the [version-specific release page](https://github.com/anaresil137/Tanit-Releases/releases/tag/v1.0.8).
 
+By downloading or using the packages you agree to the applicable third-party terms, including the Microsoft distributable-code conditions described in [Third-party notices](https://github.com/anaresil137/Tanit-Releases/blob/main/THIRD-PARTY-NOTICES.md). The Python license and original runtime notices are included in each package.
+
 ## 1. Choose a package
 
 - [Windows x64 installer](https://github.com/anaresil137/Tanit-Releases/releases/download/v1.0.8/Tanit-1.0.8-windows-x64.exe). The recommended, per-user installation.

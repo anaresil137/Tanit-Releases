@@ -6,6 +6,8 @@ An integrated research environment for exploring literature, reading PDFs, writi
 
 **Tanit v1.0.8 — Windows Desktop** is a Windows x64 pre-release.
 
+Before downloading or using these packages, review and accept the applicable third-party terms, including Microsoft's distributable-code conditions identified in [Third-party notices](THIRD-PARTY-NOTICES.md).
+
 | Package | Download |
 | --- | --- |
 | Per-user installer · recommended | [Download Windows installer (.exe)](https://github.com/anaresil137/Tanit-Releases/releases/download/v1.0.8/Tanit-1.0.8-windows-x64.exe) |
