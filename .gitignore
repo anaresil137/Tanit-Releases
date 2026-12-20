@@ -1,0 +1,14 @@
+# Publish application packages as reviewed GitHub Release assets.
+*.exe
+*.zip
+*.7z
+*.xz
+*.tar
+*.gz
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+staging/
+downloads/
