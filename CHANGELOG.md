@@ -1,5 +1,35 @@
 # Changelog
 
+## v1.1.1-rc.1 — Windows Desktop pre-release
+
+### Highlights
+
+- Shared Markdown notes navigation. The top-level Markdown notes collection has a cleaner row while retaining disclosure, drop targeting and the contextual folder commands. Child folders retain their action controls.
+- Document details, metadata editing, local PDF recognition and bibliography creation are accessible for eligible Hybrid PDF records. Review field suggestions and provenance before saving. Available cached metadata remains visible offline. Explicit online lookups use only reviewed query fields and depend on available provider capabilities.
+- Choose material in split readers opens the Collection Browser directly. Browse folders and collections, distinguish duplicate names, search and preview available metadata. Select PDF or Markdown material and open it in the requested pane. A remote-only transfer does not block other panes and can be cancelled and retried.
+- Windows Settings includes background desktop update checks, Stable and Preview channels, release notes, skip and download controls, and verified package downloads. Installation still follows the separate reviewed manual procedure.
+- Windows Local Codex is an opt-in preview. It requires a separately installed compatible official signed Codex CLI, the Windows Microsoft Execution Containers isolation capability, a personal sign-in and scoped consent. Tanit verifies the actual execution boundary and tool-free protocol before enabling a connection, and keeps it unavailable if required checks fail. Core research, metadata, reading and synchronization workflows work without the CLI.
+- Markdown filename and import receipt handling includes longer supported filenames while preserving byte-identical source text and registered note identities.
+
+### Compatibility and limits
+
+- Windows x64 release candidate. macOS and Linux packages and the cross-platform stable-release qualification contract are outside this distribution.
+- Hybrid metadata editing and recognition use the compatible Hosted writer and account authorization. Existing server versions without the new capability retain existing workflows, and unavailable edits are identified in the interface. Hosted access requires an authorized private network and a valid account. Obtain access instructions from your administrator privately.
+- Public Windows package download requires the selected channel and verified published metadata. Automatic installation and restart are still gated by publisher trust and the separate native recovery and activation procedure. No change to the existing stable release trust requirements is implied.
+- Versions are compared by version string. If you already have a build named `1.1.1-rc.1`, its update checker will not automatically offer another build with the same version. Compare the verified package provenance and hashes, and use the manual upgrade instructions when appropriate.
+- Existing Markdown import limits, unsupported attachment behavior and safe source-file preservation continue to apply. Earlier writers can reject longer filenames or unsettled imports. Keep accepted data and seek guidance if an application rollback would be incompatible.
+- Local Codex preview qualification includes isolation, account verification, model discovery, sign-in initiation and synthetic request behavior. Final packaged personal sign-in completion and live ChatGPT inference remain unverified. Model availability depends on the provider and personal account.
+
+### Qualification
+
+- Exact final source tests recorded 32 passes and two skips. Synthetic browser tests exercised Research Discussion and Literature Processing (8/8 passed), and both actual synthetic wire checks passed.
+- The official signed Codex CLI 0.179.0 and native MXC controls were verified. A privately authorized isolated native session against the exact corrected source passed authenticated account and expected model discovery checks. The final Electron sign-in link and initiation passed. This evidence does not establish a live model response from the final packaged candidate.
+- Exact final packaged Electron baseline passed 6/6, with actual Standalone and Hybrid MXC control checks 2/2. The native portable lifecycle passed 1/1 (78.61 seconds), and the independent standard-user NSIS installation, direct same-displayed-version upgrade, full payload validation, compatible rollback, re-upgrade, DPAPI and identity continuity, pending/accepted-write protection, uninstall and cleanup test passed 1/1 (398.514 seconds).
+
+### 中文摘要
+
+v1.1.1-rc.1 是 Windows x64 预发行版本，改进 Markdown 侧栏、Hybrid 文献元数据查看与编辑，以及分栏阅读的资源选择。Windows 支持检查预览更新并验证下载；安装仍遵循独立的手动验证和恢复流程。Windows 本地 Codex 是需主动启用的预览功能，只有兼容 CLI、运行隔离检查、个人登录与必要授权均通过才可用。已验证本地隔离、账户及模型检测和模拟请求，最终安装包登录链接已通过验证，个人登录完成及真实 ChatGPT 推理仍待验证。使用 Hybrid 仍需要兼容的 Hosted 与管理员授权。若已有同一版本号的构建，请核对发布包的来源和 SHA-256。
+
 ## v1.1.0 — Windows Desktop pre-release
 
 ### Added
