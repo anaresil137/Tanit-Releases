@@ -1,4 +1,4 @@
-# Third-party notices — Tanit v1.0.8 Windows x64
+# Third-party notices — Tanit v1.1.0 Windows x64
 
 Tanit distributes third-party application runtimes, libraries, fonts and other components. Their respective license terms apply to those components. This notice indexes licenses and accompanying materials shipped with the Windows application packages. In an installed or extracted copy, retain all the referenced files and the rest of the distribution alongside `Tanit.exe`.
 

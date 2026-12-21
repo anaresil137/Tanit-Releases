@@ -1,5 +1,33 @@
 # Changelog
 
+## v1.1.0 — Windows Desktop pre-release
+
+### Added
+
+- Markdown folder import from Settings, with native folder selection, reviewed source and destination paths, staged file verification, and explicit publication. Import preserves original UTF-8 bytes, including YAML, BOMs, CRLF, mathematical source and relative folder paths. The selected source folder remains unchanged.
+- Existing compatible directories are retained and identical registered note bytes reuse their original identities. Differing content, ambiguous paths and unregistered destination files require review before publication. Interrupted staging supports retry and cancellation while preserving accepted writes.
+- Shared WikiLink resolution, frontmatter aliases, headings and backlink occurrence navigation from saved Markdown. The existing mathematical Markdown renderer and editor work with imported notes. Verified link and source ranges remain tied to the saved text.
+- Compatible authenticated Hosted folder import and canonical backlink reads for eligible Hybrid replicas. Existing account and workspace authorization continues to control publication and reads.
+
+### Improved
+
+- Bulk import uses bounded per-file staging and batched catalogue publication. The unchanged PDF index remains available while notes are imported and indexed.
+- Windows import checks source filenames, exact UTF-8 and file hashes, checks directory metadata for hidden and reparse entries, and refuses unsafe traversal. Non-Markdown attachments and private configuration entries are excluded.
+- Markdown rendering and live editor ranges handle a leading UTF-8 BOM without changing stored bytes.
+
+### Qualification and known limitations
+
+- This is a Windows x64 pre-release. The installer and portable application are unsigned; verify the published SHA-256 before use. Windows native package tests cover protected installation and upgrade, startup, folder import, editing, WikiLinks, backlinks and synchronization. Public macOS/Linux packages and the full cross-platform stable-release gate are outside this release.
+- The actual Windows folder dialog passed its native acceptance test with a disposable source folder, verifying rendered equations and tables, WikiLink navigation, exact backlink selection, save/reopen and unchanged original source bytes. It also verified the synchronized Hosted bytes and replica identity.
+- Native portable package verification passed 9/9 and unpacked application verification passed 4/4. The isolated standard-user NSIS lifecycle test passed its clean installation, direct upgrade from the exact v1.0.8 release, credential continuity, persisted notes and identities, uninstall and cleanup assertions. Its first run passed the application assertions but did not record the child exit status at the outer launcher. The independent repeat passed 1/1 with a successful exit and verified cleanup.
+- Native Windows Standalone and Hybrid synthetic fixtures exercised 10, 100 and 1,000 notes with exact byte and identity verification. Import supports up to 1,000 notes, 64 MiB of Markdown in a batch and 256 KiB per note, with additional path and entry limits. Performance varies with note size, storage and network.
+- This is a controlled Markdown import workflow. The native chooser retains ordinary empty directories; browser directory input may omit empty folders. Attachments and unsupported formats are excluded. Existing Obsidian plugin execution and automatic vault synchronization are outside the supported workflow.
+- Hosted folder import and canonical backlink reads require the compatible server capability and account authorization. Canonical backlinks resume on reconnection; some derived YAML aliases may be unavailable in the Hybrid browse projection while offline or in account/workspace parity mode. Standalone remains available offline. Use manual Windows installation and package verification for this pre-release.
+
+### 中文摘要
+
+v1.1.0 新增 Markdown 文件夹导入、WikiLink、别名及反向链接。导入保留相对目录、原始 UTF-8 字节、数学公式及 YAML，源文件不变。相同内容的已登记笔记复用原有身份，冲突需先处理。新 Hybrid 功能需要兼容 Hosted 服务与授权账户。本 Windows x64 预发行安装包未签名，请从正式发布页下载并验证 SHA-256。
+
 ## v1.0.8 — Windows Desktop pre-release
 
 ### Added

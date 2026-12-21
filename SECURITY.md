@@ -2,7 +2,7 @@
 
 ## Supported distribution
 
-This repository publishes Tanit desktop packages and release information. The current Windows x64 distribution, v1.0.8, is a pre-release. See [Installation](INSTALLATION.md) for package verification and the actual package-signing status.
+This repository publishes Tanit desktop packages and release information. The current Windows x64 distribution, v1.1.0, is a pre-release. See [Installation](INSTALLATION.md) for package verification and the actual package-signing status.
 
 ## Report security concerns
 
